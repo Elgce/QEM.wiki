@@ -13,7 +13,7 @@
 * 将上述文件放入新项目的Debug目录下
 * engine3D中的includes,lib,libs文件夹添加到新项目的Debug中
 * 将engine3D文件夹中的所有.h文件添加到新项目的头文件中
-* 将engine3D.***，glew32**.***,SDL2.***添加到新项目的资源文件中
+* 将engine3D.XXX，glew32XX.XXX,SDL2.XXX添加到新项目的资源文件中
 * 项目属性->VC++目录->外部包含目录/库目录:添加includes，lib，libs三个文件夹
 * 项目属性->C/C++->代码生成->运行库：多线程调试DLL(/MDd)
 * 项目属性->链接器->附加依赖项：添加engine3D.lib
