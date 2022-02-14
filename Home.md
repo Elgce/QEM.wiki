@@ -24,6 +24,6 @@
 * main函数前通过_declspec(dllimport) class Shape;调用dll中的Shape类
 * 使用函数Shape(const std::string & fileName, int simplifyFlag, double percent, const char* outPath);实现接口功能
 * fileName：读入文件的路径，应当以".obj"".stl"".STL"为文件后缀名
-* simplifyFlag：0~不进行简化；1~进行简化
+* simplifyFlag：0：不进行简化；1：进行简化
 * percent:简化的比例，0~1的小数
 * outPath：输出文件的保存路径
